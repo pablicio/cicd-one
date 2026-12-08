@@ -39,7 +39,7 @@ O código em português está em [`pt/`](pt/). `capitulos/` acompanha o livro; `
 
 ## Com quem este livro conversa
 
-- **[Git One](https://www.pensarbem.com.br/git-one)** — o histórico que o pipeline lê — materiais ainda vão entrar
+- **[Git One](../git-one/)** — o histórico que o pipeline lê
 - **[Docker One](../docker-one/)** — a imagem que o pipeline publica
 - **[Linux One](../linux-one/)** — o script que o runner executa
 - **[Java One · volume 2](../java-one/)** — uma API que precisa deste pipeline
