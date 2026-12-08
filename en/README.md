@@ -14,7 +14,7 @@
 In Belém the river-boat ticket app was down two hours forty-five on the busiest Friday — a hand deploy with no way back. The book teaches the pipeline: reproducible build, test, artifact, secret, then the same design in GitHub Actions, GitLab CI, CircleCI and Jenkins.
 
 <p align="center">
-  [![Preview](https://img.shields.io/badge/Pensar_Bem-preview-009739?style=for-the-badge)](https://www.pensarbem.com.br/cicd-one)
+  <a href="https://www.pensarbem.com.br/cicd-one"><img src="https://img.shields.io/badge/Preview-Pensar_Bem-009739?style=for-the-badge" alt="Preview"></a>
 </p>
 
 ## Architecture
@@ -35,7 +35,7 @@ This title teaches the tool in the environment itself — the shell, the pipelin
 
 
 
-Portuguese sources live in [`pt/`](../pt/). Chapter folders follow the book; `projeto-final/`, when present, is the system at the last chapter.
+Portuguese sources are in [`pt/`](../pt/). `capitulos/` follows the book. `projeto-final/`, if it's there, is the system at the last chapter.
 
 ## How this book connects
 
